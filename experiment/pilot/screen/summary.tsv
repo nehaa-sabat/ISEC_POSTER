@@ -1,0 +1,238 @@
+task	outcome	instructions	ms	covered	error
+algorithms/BellmanFord-FunSat01	crash	3172	1128	21	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/BellmanFord-FunSat02	crash	3171	1101	20	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/BellmanFord-FunUnsat01	crash	3172	1179	21	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/BellmanFord-FunUnsat02	crash	3171	1125	20	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/BellmanFord-MemSat01	crash	3172	956	21	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/BellmanFord-MemSat02	crash	3171	1176	20	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/BellmanFord-MemUnsat01	crash	3172	1010	21	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/BellmanFord-MemUnsat02	crash	3168	1050	18	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/BinaryTreeSearch-FunSat01	time_budget	70006	20228	151	
+algorithms/BinaryTreeSearch-FunUnsat01	time_budget	60019	22242	139	
+algorithms/BinaryTreeSearch-MemSat01	time_budget	90011	20542	135	
+algorithms/BinaryTreeSearch-MemUnsat01	time_budget	80011	21464	132	
+algorithms/BinaryTreeSearch-MemUnsat02	finished	3421	1080	101	
+algorithms/InsertionSort-FunSat01	crash	3167	777	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/InsertionSort-FunSat02	crash	3167	835	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/InsertionSort-FunUnsat01	crash	3167	687	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/InsertionSort-MemSat01	crash	3167	726	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/InsertionSort-MemUnsat01	crash	3167	709	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/MergeSortIterative-FunSat01	crash	3167	840	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/MergeSortIterative-FunSat02	crash	3167	886	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/MergeSortIterative-FunUnsat01	crash	3167	578	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/MergeSortIterative-MemSat01	crash	3167	601	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/MergeSortIterative-MemUnsat01	crash	3167	645	17	java.lang.RuntimeException: NEWARRAY: symbolic array length
+algorithms/RedBlackTree-FunSat01	time_budget	240034	20158	291	
+algorithms/RedBlackTree-FunUnsat01	time_budget	870768	20295	274	
+algorithms/RedBlackTree-MemSat01	time_budget	210018	20482	391	
+algorithms/RedBlackTree-MemUnsat01	time_budget	190013	20607	395	
+algorithms/SortedListInsert-FunSat01	time_budget	50017	20759	78	
+algorithms/SortedListInsert-FunSat02	time_budget	80008	22829	87	
+algorithms/SortedListInsert-FunUnsat01	time_budget	70002	22263	81	
+algorithms/SortedListInsert-MemSat01	time_budget	60002	22839	64	
+algorithms/SortedListInsert-MemUnsat01	time_budget	60002	23204	70	
+algorithms/Trie-FunSat01	finished	4253	1107	242	
+algorithms/Trie-FunUnsat01	finished	4297	1065	243	
+algorithms/Trie-MemSat01	finished	4247	1072	238	
+algorithms/Trie-MemUnsat01	finished	4059	1060	225	
+algorithms/Tsp-FunSat01	crash	3168	802	18	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/Tsp-FunUnsat01	crash	3168	730	18	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/Tsp-MemSat01	crash	3168	781	18	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+algorithms/Tsp-MemUnsat01	crash	3168	669	18	java.lang.RuntimeException: MULTIANEWARRAY: symbolic array length
+java-ranger-regression/apachecli_eqchk	time_budget	2106672	20144	1309	
+java-ranger-regression/loopCharAt	finished	3707	753	36	
+java-ranger-regression/schedule_eqchk	finished	1768012	9813	689	
+java-ranger-regression/TCAS_prop1	finished	34474	6940	336	
+java-ranger-regression/TCAS_prop2	finished	32682	4448	330	
+java-ranger-regression/TCAS_prop3	finished	32490	5483	330	
+jayhorn-recursive/Ackermann01	crash	3373	647	65	
+jayhorn-recursive/Addition	time_budget	30164	37965	52	
+jayhorn-recursive/InfiniteLoop	crash	3166	824	21	
+jayhorn-recursive/SatAckermann01	time_budget	563868	36440	61	
+jayhorn-recursive/SatAckermann02	time_budget	563832	34498	64	
+jayhorn-recursive/SatAckermann03	time_budget	563871	37108	64	
+jayhorn-recursive/SatAddition01	time_budget	30203	41296	50	
+jayhorn-recursive/SatEvenOdd01	time_budget	30135	41046	54	
+jayhorn-recursive/SatFibonacci01	time_budget	97454	22078	48	
+jayhorn-recursive/SatFibonacci02	finished	4360	884	39	
+jayhorn-recursive/SatFibonacci03	time_budget	97437	23493	46	
+jayhorn-recursive/SatGcd	crash	3352	1376	58	
+jayhorn-recursive/SatHanoi01	time_budget	396163	36823	69	
+jayhorn-recursive/SatMccarthy91	time_budget	70118	22094	37	
+jayhorn-recursive/SatMultCommutative01	time_budget	50020	20682	52	
+jayhorn-recursive/SatPrimes01	crash	3305	1067	70	
+jayhorn-recursive/UnsatAckermann01	crash	3387	1216	49	
+jayhorn-recursive/UnsatAddition01	crash	5420	1723	51	
+jayhorn-recursive/UnsatAddition02	time_budget	30059	28804	50	
+jayhorn-recursive/UnsatEvenOdd01	crash	3311	1176	58	
+jayhorn-recursive/UnsatFibonacci01	time_budget	156324	31525	47	
+jayhorn-recursive/UnsatFibonacci02	time_budget	156351	34950	47	
+jayhorn-recursive/UnsatMccarthy91	crash	3233	885	40	
+MinePump/spec1-5_product1	finished	844263	9806	348	
+MinePump/spec1-5_product10	finished	428949	7926	340	
+MinePump/spec1-5_product11	finished	275858	8988	349	
+MinePump/spec1-5_product12	finished	363524	11818	355	
+MinePump/spec1-5_product13	finished	441322	11867	346	
+MinePump/spec1-5_product14	finished	441333	11542	346	
+MinePump/spec1-5_product15	finished	279650	7262	355	
+MinePump/spec1-5_product16	finished	371348	9405	361	
+MinePump/spec1-5_product17	finished	441322	10179	346	
+MinePump/spec1-5_product18	finished	441333	9998	346	
+MinePump/spec1-5_product19	finished	279650	6869	355	
+MinePump/spec1-5_product2	finished	428949	10445	340	
+MinePump/spec1-5_product20	finished	371348	9602	361	
+MinePump/spec1-5_product21	finished	453706	10038	352	
+MinePump/spec1-5_product22	finished	453717	10332	352	
+MinePump/spec1-5_product23	finished	283442	6182	361	
+MinePump/spec1-5_product24	finished	379172	8538	367	
+MinePump/spec1-5_product25	finished	441322	11238	346	
+MinePump/spec1-5_product26	finished	441333	9973	346	
+MinePump/spec1-5_product27	finished	279650	7617	355	
+MinePump/spec1-5_product28	finished	371348	8955	361	
+MinePump/spec1-5_product29	finished	453706	10346	352	
+MinePump/spec1-5_product3	finished	275858	7498	349	
+MinePump/spec1-5_product30	finished	453717	10349	352	
+MinePump/spec1-5_product31	finished	283442	7875	361	
+MinePump/spec1-5_product32	finished	379172	9411	367	
+MinePump/spec1-5_product33	finished	391729	12600	401	
+MinePump/spec1-5_product34	finished	391740	12885	401	
+MinePump/spec1-5_product35	finished	265404	7495	415	
+MinePump/spec1-5_product36	finished	354668	11709	421	
+MinePump/spec1-5_product37	finished	657589	12542	421	
+MinePump/spec1-5_product38	finished	657600	12368	421	
+MinePump/spec1-5_product39	finished	349276	8256	431	
+MinePump/spec1-5_product4	finished	363524	9085	355	
+MinePump/spec1-5_product40	finished	458596	11854	437	
+MinePump/spec1-5_product41	time_budget	841045	20837	411	
+MinePump/spec1-5_product42	finished	841056	19543	411	
+MinePump/spec1-5_product43	finished	427964	11149	425	
+MinePump/spec1-5_product44	finished	635692	13313	431	
+MinePump/spec1-5_product45	finished	1218307	15717	422	
+MinePump/spec1-5_product46	finished	1218318	15116	422	
+MinePump/spec1-5_product47	finished	544876	7896	432	
+MinePump/spec1-5_product48	finished	776148	11101	438	
+MinePump/spec1-5_product49	finished	688765	8006	415	
+MinePump/spec1-5_product5	finished	441322	9412	346	
+MinePump/spec1-5_product50	finished	688776	8775	415	
+MinePump/spec1-5_product51	finished	358340	6671	425	
+MinePump/spec1-5_product52	finished	473516	8131	431	
+MinePump/spec1-5_product53	finished	708241	9858	431	
+MinePump/spec1-5_product54	finished	708252	10100	431	
+MinePump/spec1-5_product55	finished	364228	7748	441	
+MinePump/spec1-5_product56	finished	484716	9518	447	
+MinePump/spec1-5_product57	finished	1307533	7084	420	
+MinePump/spec1-5_product58	finished	1307544	7633	420	
+MinePump/spec1-5_product59	finished	571140	9092	430	
+MinePump/spec1-5_product6	finished	441333	13946	346	
+MinePump/spec1-5_product60	finished	808388	9646	436	
+MinePump/spec1-5_product61	finished	1343425	9423	432	
+MinePump/spec1-5_product62	finished	1343436	9996	432	
+MinePump/spec1-5_product63	finished	581924	8500	442	
+MinePump/spec1-5_product64	finished	827572	7857	448	
+MinePump/spec1-5_product7	finished	279650	9480	355	
+MinePump/spec1-5_product8	finished	371348	11564	361	
+MinePump/spec1-5_product9	finished	428938	11962	340	
+jpf-regression/ExDarko_false	finished	3603	1558	97	
+jpf-regression/ExDarko_true	finished	3313	1372	88	
+jpf-regression/ExException_false	finished	3201	1056	31	
+jpf-regression/ExException_true	finished	3223	1006	43	
+jpf-regression/ExGenSymExe_false	finished	3200	729	61	
+jpf-regression/ExGenSymExe_true	finished	3223	895	61	
+jpf-regression/ExLazy_false	finished	3202	867	31	
+jpf-regression/ExLazy_true	finished	3224	793	31	
+jpf-regression/ExMIT_false	finished	3195	786	28	
+jpf-regression/ExMIT_true	finished	3174	1003	26	
+jpf-regression/ExSymExe10_false	finished	3224	1055	52	
+jpf-regression/ExSymExe10_true	finished	3210	1050	55	
+jpf-regression/ExSymExe11_false	finished	3224	911	52	
+jpf-regression/ExSymExe11_true	finished	3211	995	57	
+jpf-regression/ExSymExe12_false	finished	3230	1055	58	
+jpf-regression/ExSymExe12_true	finished	3215	999	61	
+jpf-regression/ExSymExe13_false	finished	3310	1161	68	
+jpf-regression/ExSymExe13_true	finished	3233	1022	64	
+jpf-regression/ExSymExe14_false	finished	3227	1057	55	
+jpf-regression/ExSymExe14_true	finished	3215	717	61	
+jpf-regression/ExSymExe15_false	finished	3239	1052	63	
+jpf-regression/ExSymExe15_true	finished	3212	960	58	
+jpf-regression/ExSymExe16_false	finished	3169	799	43	
+jpf-regression/ExSymExe16_true	finished	3153	783	46	
+jpf-regression/ExSymExe17_false	finished	3171	811	45	
+jpf-regression/ExSymExe17_true	finished	3156	538	49	
+jpf-regression/ExSymExe18_false	finished	3223	1179	53	
+jpf-regression/ExSymExe18_true	finished	3164	1021	57	
+jpf-regression/ExSymExe19_false	finished	3263	1216	62	
+jpf-regression/ExSymExe19_true	finished	3217	1060	63	
+jpf-regression/ExSymExe1_false	finished	3260	1021	57	
+jpf-regression/ExSymExe1_true	finished	3152	613	45	
+jpf-regression/ExSymExe20_false	finished	3272	1078	70	
+jpf-regression/ExSymExe20_true	finished	3163	854	56	
+jpf-regression/ExSymExe21_false	finished	3290	771	60	
+jpf-regression/ExSymExe21_true	finished	3163	716	56	
+jpf-regression/ExSymExe25_false	finished	3295	863	62	
+jpf-regression/ExSymExe25_true	finished	3162	726	55	
+jpf-regression/ExSymExe26_false	finished	3223	947	51	
+jpf-regression/ExSymExe26_true	finished	3153	817	46	
+jpf-regression/ExSymExe27_false	finished	3254	967	53	
+jpf-regression/ExSymExe27_true	finished	3157	641	50	
+jpf-regression/ExSymExe28_false	finished	3266	771	56	
+jpf-regression/ExSymExe28_true	finished	3150	688	43	
+jpf-regression/ExSymExe29_false	finished	3280	857	50	
+jpf-regression/ExSymExe29_true	finished	3152	860	45	
+jpf-regression/ExSymExe2_false	finished	3281	1025	72	
+jpf-regression/ExSymExe2_true	finished	3153	828	46	
+jpf-regression/ExSymExe3_false	finished	3259	744	56	
+jpf-regression/ExSymExe3_true	finished	3155	588	48	
+jpf-regression/ExSymExe4_false	finished	3264	1033	62	
+jpf-regression/ExSymExe4_true	finished	3155	878	48	
+jpf-regression/ExSymExe5_false	finished	3290	1086	54	
+jpf-regression/ExSymExe5_true	finished	3157	888	50	
+jpf-regression/ExSymExe6_false	finished	3244	874	47	
+jpf-regression/ExSymExe6_true	finished	3155	791	48	
+jpf-regression/ExSymExe7_false	finished	3250	1164	71	
+jpf-regression/ExSymExe7_true	finished	3213	1000	59	
+jpf-regression/ExSymExe8_false	finished	3269	1254	66	
+jpf-regression/ExSymExe8_true	finished	3159	833	52	
+jpf-regression/ExSymExe9_false	finished	3171	722	45	
+jpf-regression/ExSymExe9_true	finished	3156	642	49	
+jpf-regression/ExSymExeArrays_false	finished	3159	907	37	
+jpf-regression/ExSymExeArrays_true	finished	3141	658	38	
+jpf-regression/ExSymExeBool_false	finished	3159	765	35	
+jpf-regression/ExSymExeBool_true	finished	3142	874	37	
+jpf-regression/ExSymExeComplexMath_false	finished	3165	830	34	
+jpf-regression/ExSymExeComplexMath_true	finished	3147	645	35	
+jpf-regression/ExSymExeD2I_false	finished	3157	780	35	
+jpf-regression/ExSymExeD2I_true	crash	3204	712	37	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeD2L_false	crash	3172	728	27	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeD2L_true	crash	3204	900	37	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeF2I_false	finished	3157	720	35	
+jpf-regression/ExSymExeF2I_true	crash	3205	822	37	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeF2L_false	crash	3177	800	31	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeF2L_true	crash	3205	806	37	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExe_false	finished	3163	719	39	
+jpf-regression/ExSymExeFNEG_false	crash	3177	672	29	
+jpf-regression/ExSymExeFNEG_true	crash	3181	683	33	
+jpf-regression/ExSymExeGetStatic_false	finished	3148	688	25	
+jpf-regression/ExSymExeGetStatic_true	finished	3132	814	28	
+jpf-regression/ExSymExeI2D_false	crash	3175	986	28	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeI2D_true	crash	3182	859	35	java.lang.RuntimeException: ## Error Z3 
+jpf-regression/ExSymExeI2F_false	finished	3156	758	34	
+jpf-regression/ExSymExeI2F_true	finished	3218	799	40	
+jpf-regression/ExSymExeLCMP_false	finished	3206	756	37	
+jpf-regression/ExSymExeLCMP_true	finished	3189	873	39	
+jpf-regression/ExSymExeLongBytecodes_false	finished	3307	1064	82	
+jpf-regression/ExSymExeLongBytecodes_true	finished	3489	1066	97	
+jpf-regression/ExSymExeResearch_false	finished	3274	1003	71	
+jpf-regression/ExSymExeResearch_true	finished	3303	899	74	
+jpf-regression/ExSymExeSimple_false	finished	3208	908	37	
+jpf-regression/ExSymExeSimple_true	finished	3204	791	47	
+jpf-regression/ExSymExeSuzette_false	finished	3301	1039	70	
+jpf-regression/ExSymExeSuzette_true	finished	3198	1033	46	
+jpf-regression/ExSymExeSwitch_false	finished	3215	1008	38	
+jpf-regression/ExSymExeSwitch_true	finished	3180	656	28	
+jpf-regression/ExSymExeTestAssignments_false	finished	3195	596	26	
+jpf-regression/ExSymExeTestAssignments_true	finished	3176	824	27	
+jpf-regression/ExSymExeTestClassFields_false	finished	3206	1008	36	
+jpf-regression/ExSymExeTestClassFields_true	finished	3182	871	31	
+jpf-regression/ExSymExe_true	finished	3145	701	42	
+jpf-regression/TestLazy_false	finished	3211	782	37	
+jpf-regression/TestLazy_true	finished	3192	664	37	

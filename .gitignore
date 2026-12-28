@@ -1,0 +1,5 @@
+# Not part of the repository (kept locally only)
+not_for_repo/
+~$*
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+/opt/sv-benchmarks/java/java-ranger-regression/printtokens_eqchk/prop1/Main.java:15: error: cannot find symbol
+    PrintTokens2 p = new PrintTokens2();
+    ^
+  symbol:   class PrintTokens2
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/printtokens_eqchk/prop1/Main.java:15: error: cannot find symbol
+    PrintTokens2 p = new PrintTokens2();
+                         ^
+  symbol:   class PrintTokens2
+  location: class Main
+2 errors

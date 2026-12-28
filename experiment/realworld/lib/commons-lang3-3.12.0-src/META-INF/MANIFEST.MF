@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Implementation-Title: Apache Commons Lang
+Implementation-Version: 3.12.0
+Specification-Vendor: The Apache Software Foundation
+Specification-Title: Apache Commons Lang
+Created-By: Maven Source Plugin 3.2.1
+Specification-Version: 3.12
+Implementation-Vendor: The Apache Software Foundation
+

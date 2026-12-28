@@ -1,0 +1,101 @@
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:4: error: cannot find symbol
+    InfusionMgrFunctional infusionMgr = new InfusionMgrFunctional();
+    ^
+  symbol:   class InfusionMgrFunctional
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:4: error: cannot find symbol
+    InfusionMgrFunctional infusionMgr = new InfusionMgrFunctional();
+                                            ^
+  symbol:   class InfusionMgrFunctional
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:6: error: cannot find symbol
+    B localB = new B();
+    ^
+  symbol:   class B
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:6: error: cannot find symbol
+    B localB = new B();
+                   ^
+  symbol:   class B
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:8: error: cannot find symbol
+    DW localDW = new DW();
+    ^
+  symbol:   class DW
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:8: error: cannot find symbol
+    DW localDW = new DW();
+                     ^
+  symbol:   class DW
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:12: error: cannot find symbol
+    TopLevelModeOutputs rtuTlmModeIn = new TopLevelModeOutputs();
+    ^
+  symbol:   class TopLevelModeOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:12: error: cannot find symbol
+    TopLevelModeOutputs rtuTlmModeIn = new TopLevelModeOutputs();
+                                           ^
+  symbol:   class TopLevelModeOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:14: error: cannot find symbol
+    OperatorCommands rtuOpCmdIn = new OperatorCommands();
+    ^
+  symbol:   class OperatorCommands
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:14: error: cannot find symbol
+    OperatorCommands rtuOpCmdIn = new OperatorCommands();
+                                      ^
+  symbol:   class OperatorCommands
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:16: error: cannot find symbol
+    PatientInputs rtuPatientIn = new PatientInputs();
+    ^
+  symbol:   class PatientInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:16: error: cannot find symbol
+    PatientInputs rtuPatientIn = new PatientInputs();
+                                     ^
+  symbol:   class PatientInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:18: error: cannot find symbol
+    ConfigOutputs rtuConfigIn = new ConfigOutputs();
+    ^
+  symbol:   class ConfigOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:18: error: cannot find symbol
+    ConfigOutputs rtuConfigIn = new ConfigOutputs();
+                                    ^
+  symbol:   class ConfigOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:20: error: cannot find symbol
+    AlarmOutputs rtuAlarmIn = new AlarmOutputs();
+    ^
+  symbol:   class AlarmOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:20: error: cannot find symbol
+    AlarmOutputs rtuAlarmIn = new AlarmOutputs();
+                                  ^
+  symbol:   class AlarmOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:22: error: cannot find symbol
+    SystemStatusOutputs rtuSysStatIn = new SystemStatusOutputs();
+    ^
+  symbol:   class SystemStatusOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:22: error: cannot find symbol
+    SystemStatusOutputs rtuSysStatIn = new SystemStatusOutputs();
+                                           ^
+  symbol:   class SystemStatusOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:24: error: cannot find symbol
+    InfusionManagerOutputs rtyImOut = new InfusionManagerOutputs();
+    ^
+  symbol:   class InfusionManagerOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/infusion/prop13/Main.java:24: error: cannot find symbol
+    InfusionManagerOutputs rtyImOut = new InfusionManagerOutputs();
+                                          ^
+  symbol:   class InfusionManagerOutputs
+  location: class Main
+20 errors

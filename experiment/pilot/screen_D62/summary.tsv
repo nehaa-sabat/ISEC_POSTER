@@ -1,0 +1,36 @@
+task	outcome	instructions	ms	covered	error
+java-ranger-regression/alarm/prop1	time_budget	150002	21158	1689	
+java-ranger-regression/alarm/prop10	time_budget	210029	20777	1510	
+java-ranger-regression/alarm/prop2	time_budget	150053	20632	1686	
+java-ranger-regression/alarm/prop3	time_budget	150053	20961	1691	
+java-ranger-regression/alarm/prop4	time_budget	150002	20408	1686	
+java-ranger-regression/alarm/prop5	time_budget	150050	20619	1686	
+java-ranger-regression/alarm/prop6	time_budget	110032	20486	1526	
+java-ranger-regression/alarm/prop8	time_budget	120174	20682	1691	
+java-ranger-regression/alarm/prop9	time_budget	130157	22092	1681	
+java-ranger-regression/infusion/prop1	finished	5481	2440	485	
+java-ranger-regression/infusion/prop10	finished	5515	2283	493	
+java-ranger-regression/infusion/prop11	finished	5515	2518	493	
+java-ranger-regression/infusion/prop12	finished	5494	2133	494	
+java-ranger-regression/infusion/prop13	finished	5503	2179	500	
+java-ranger-regression/infusion/prop2	finished	5489	2115	491	
+java-ranger-regression/infusion/prop3	finished	5510	1986	494	
+java-ranger-regression/infusion/prop4	finished	5510	1936	494	
+java-ranger-regression/infusion/prop5	finished	5528	1954	512	
+java-ranger-regression/infusion/prop6	finished	5489	1920	491	
+java-ranger-regression/infusion/prop7	finished	5525	1888	499	
+java-ranger-regression/infusion/prop8	finished	5520	1739	504	
+java-ranger-regression/infusion/prop9	finished	5515	2493	493	
+java-ranger-regression/nanoxml_eqchk/prop1	crash	3717	1304	189	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/nanoxml_eqchk/prop2	crash	3636	1275	189	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/nanoxml_eqchk/prop3	crash	3717	1846	189	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/printtokens_eqchk/prop1	crash	4872	2312	442	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/printtokens_eqchk/prop2	crash	4872	2204	442	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/replace5_eqchk/prop1	time_budget	4475866	20035	1293	
+java-ranger-regression/replace5_eqchk/prop2	time_budget	1747402	20532	1308	
+java-ranger-regression/siena_eqchk/prop1	crash	205838	4501	1291	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/siena_eqchk/prop2	crash	202674	4428	1292	java.lang.RuntimeException: ## Error Z3 
+java-ranger-regression/WBS/prop1	finished	63144	5862	322	
+java-ranger-regression/WBS/prop2	finished	83144	4534	323	
+java-ranger-regression/WBS/prop3	finished	64344	3919	324	
+java-ranger-regression/WBS/prop4	time_budget	840006	20030	323	

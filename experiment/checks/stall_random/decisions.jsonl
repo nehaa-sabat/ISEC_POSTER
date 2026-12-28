@@ -1,0 +1,8 @@
+{"decision":1,"trigger":"stall","chooser":"random","instr":9210,"ms":1372,"queue":1,"covered":69,"excluded":[],"offered":[{"key":"Main:31","states":1,"hits":964}],"choice":1,"status":"ok","latency_ms":0}
+{"window_end":1,"reason":"budget","instr_used":6129,"gained":0,"instr":15339,"ms":1991}
+{"decision":2,"trigger":"stall","chooser":"random","instr":27611,"ms":2600,"queue":1,"covered":69,"excluded":["Main:31"],"offered":[],"choice":0,"status":"no_groups","latency_ms":0}
+{"decision":3,"trigger":"stall","chooser":"random","instr":52170,"ms":3638,"queue":1,"covered":69,"excluded":[],"offered":[{"key":"Main:31","states":1,"hits":8078}],"choice":1,"status":"ok","latency_ms":0}
+{"window_end":3,"reason":"budget","instr_used":49134,"gained":0,"instr":101304,"ms":6649}
+{"decision":4,"trigger":"stall","chooser":"random","instr":199589,"ms":12757,"queue":1,"covered":69,"excluded":["Main:31"],"offered":[],"choice":0,"status":"no_groups","latency_ms":0}
+{"decision":5,"trigger":"stall","chooser":"random","instr":396177,"ms":23971,"queue":1,"covered":69,"excluded":[],"offered":[{"key":"Main:31","states":1,"hits":65350}],"choice":1,"status":"ok","latency_ms":0}
+{"window_end":5,"reason":"budget","instr_used":393195,"gained":0,"instr":789372,"ms":49985}

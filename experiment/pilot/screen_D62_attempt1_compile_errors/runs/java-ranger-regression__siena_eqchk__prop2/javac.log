@@ -1,0 +1,21 @@
+/opt/sv-benchmarks/java/java-ranger-regression/siena_eqchk/prop2/Main.java:16: error: cannot find symbol
+    SENPDriver s = new SENPDriver();
+    ^
+  symbol:   class SENPDriver
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/siena_eqchk/prop2/Main.java:16: error: cannot find symbol
+    SENPDriver s = new SENPDriver();
+                       ^
+  symbol:   class SENPDriver
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/siena_eqchk/prop2/Main.java:17: error: cannot find symbol
+    ByteBuf out1 = s.mainProcess(in0, in1, in2, in3, in4, in5, in6, in7, in8);
+    ^
+  symbol:   class ByteBuf
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/siena_eqchk/prop2/Main.java:18: error: cannot find symbol
+    ByteBuf out2 = s.mainProcess(in0, in0, in2, in3, in4, in5, in6, in7, in8);
+    ^
+  symbol:   class ByteBuf
+  location: class Main
+4 errors

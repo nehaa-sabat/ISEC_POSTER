@@ -1,0 +1,144 @@
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:4: error: cannot find symbol
+    AlarmFunctional alarm = new AlarmFunctional();
+    ^
+  symbol:   class AlarmFunctional
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:4: error: cannot find symbol
+    AlarmFunctional alarm = new AlarmFunctional();
+                                ^
+  symbol:   class AlarmFunctional
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:6: error: cannot find symbol
+    InfusionManagerOutputs rtuImIn = new InfusionManagerOutputs();
+    ^
+  symbol:   class InfusionManagerOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:6: error: cannot find symbol
+    InfusionManagerOutputs rtuImIn = new InfusionManagerOutputs();
+                                         ^
+  symbol:   class InfusionManagerOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:8: error: cannot find symbol
+    TopLevelModeOutputs rtuTlmModeIn = new TopLevelModeOutputs();
+    ^
+  symbol:   class TopLevelModeOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:8: error: cannot find symbol
+    TopLevelModeOutputs rtuTlmModeIn = new TopLevelModeOutputs();
+                                           ^
+  symbol:   class TopLevelModeOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:10: error: cannot find symbol
+    SystemMonitorOutput rtuSysMonIn = new SystemMonitorOutput();
+    ^
+  symbol:   class SystemMonitorOutput
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:10: error: cannot find symbol
+    SystemMonitorOutput rtuSysMonIn = new SystemMonitorOutput();
+                                          ^
+  symbol:   class SystemMonitorOutput
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:12: error: cannot find symbol
+    LogOutput rtuLoggingIn = new LogOutput();
+    ^
+  symbol:   class LogOutput
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:12: error: cannot find symbol
+    LogOutput rtuLoggingIn = new LogOutput();
+                                 ^
+  symbol:   class LogOutput
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:14: error: cannot find symbol
+    OperatorCommands rtuOpCmdIn = new OperatorCommands();
+    ^
+  symbol:   class OperatorCommands
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:14: error: cannot find symbol
+    OperatorCommands rtuOpCmdIn = new OperatorCommands();
+                                      ^
+  symbol:   class OperatorCommands
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:16: error: cannot find symbol
+    DrugDatabaseInputs rtuDbIn = new DrugDatabaseInputs();
+    ^
+  symbol:   class DrugDatabaseInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:16: error: cannot find symbol
+    DrugDatabaseInputs rtuDbIn = new DrugDatabaseInputs();
+                                     ^
+  symbol:   class DrugDatabaseInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:18: error: cannot find symbol
+    DeviceSensorInputs rtuSensorIn = new DeviceSensorInputs();
+    ^
+  symbol:   class DeviceSensorInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:18: error: cannot find symbol
+    DeviceSensorInputs rtuSensorIn = new DeviceSensorInputs();
+                                         ^
+  symbol:   class DeviceSensorInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:20: error: cannot find symbol
+    DeviceConfigurationInputs rtuConstIn = new DeviceConfigurationInputs();
+    ^
+  symbol:   class DeviceConfigurationInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:20: error: cannot find symbol
+    DeviceConfigurationInputs rtuConstIn = new DeviceConfigurationInputs();
+                                               ^
+  symbol:   class DeviceConfigurationInputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:22: error: cannot find symbol
+    SystemStatusOutputs rtuSysStatIn = new SystemStatusOutputs();
+    ^
+  symbol:   class SystemStatusOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:22: error: cannot find symbol
+    SystemStatusOutputs rtuSysStatIn = new SystemStatusOutputs();
+                                           ^
+  symbol:   class SystemStatusOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:24: error: cannot find symbol
+    ConfigOutputs rtuConfigIn = new ConfigOutputs();
+    ^
+  symbol:   class ConfigOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:24: error: cannot find symbol
+    ConfigOutputs rtuConfigIn = new ConfigOutputs();
+                                    ^
+  symbol:   class ConfigOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:26: error: cannot find symbol
+    AlarmOutputs rtyAlarmOut = new AlarmOutputs();
+    ^
+  symbol:   class AlarmOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:26: error: cannot find symbol
+    AlarmOutputs rtyAlarmOut = new AlarmOutputs();
+                                   ^
+  symbol:   class AlarmOutputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:28: error: cannot find symbol
+    B localB = new B();
+    ^
+  symbol:   class B
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:28: error: cannot find symbol
+    B localB = new B();
+                   ^
+  symbol:   class B
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:29: error: cannot find symbol
+    DW localDW = new DW();
+    ^
+  symbol:   class DW
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:29: error: cannot find symbol
+    DW localDW = new DW();
+                     ^
+  symbol:   class DW
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/alarm/prop9/Main.java:106: error: illegal start of type
+      checkCondition = (rtuTlmModeIn.systemOn);
+                       ^
+29 errors

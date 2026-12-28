@@ -1,0 +1,4 @@
+math_isprime seed101: # END,5567,630007,2103,forced_after_budget
+math_primefactors seed101: # END,30691,630006,5043,forced_after_budget
+math_isprime seed102: # END,5597,630010,2103,forced_after_budget
+math_primefactors seed102: # END,23512,630003,5032,forced_after_budget

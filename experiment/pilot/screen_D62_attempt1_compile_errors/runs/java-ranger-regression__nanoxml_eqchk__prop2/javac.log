@@ -1,0 +1,11 @@
+/opt/sv-benchmarks/java/java-ranger-regression/nanoxml_eqchk/prop2/Main.java:15: error: cannot find symbol
+    DumpXML d = new DumpXML();
+    ^
+  symbol:   class DumpXML
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/nanoxml_eqchk/prop2/Main.java:15: error: cannot find symbol
+    DumpXML d = new DumpXML();
+                    ^
+  symbol:   class DumpXML
+  location: class Main
+2 errors

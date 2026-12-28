@@ -1,0 +1,12 @@
+java-ranger-regression/apachecli_eqchk
+MinePump/spec1-5_product41
+algorithms/RedBlackTree-FunSat01
+algorithms/BinaryTreeSearch-FunSat01
+algorithms/SortedListInsert-FunSat01
+jayhorn-recursive/SatHanoi01
+jayhorn-recursive/SatAckermann01
+jayhorn-recursive/SatEvenOdd01
+jayhorn-recursive/SatAddition01
+jayhorn-recursive/SatMultCommutative01
+jayhorn-recursive/SatFibonacci01
+jayhorn-recursive/SatMccarthy91

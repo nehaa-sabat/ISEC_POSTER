@@ -1,0 +1,753 @@
+symbolic.min_int=-2147483648
+symbolic.min_long=-9223372036854775808
+symbolic.min_short=-32768
+symbolic.min_byte=-128
+symbolic.min_char=0
+symbolic.max_int=2147483647
+symbolic.max_long=9223372036854775807
+symbolic.max_short=32767
+symbolic.max_byte=127
+symbolic.max_char=65535
+symbolic.min_double=4.9E-324
+symbolic.max_double=1.7976931348623157E308
+JavaPathfinder core system v8.0 - (C) 2005-2014 United States Government. All rights reserved.
+
+
+====================================================== system under test
+Main.main()
+
+====================================================== search started: 11/7/26 9:24 AM
+
+====================================================== error 1
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #1
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 2
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #2
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 3
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #3
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 4
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #4
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 5
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #5
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 6
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #6
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 7
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #7
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 8
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #8
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 9
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #9
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 10
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #10
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 11
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #11
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 12
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #12
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 13
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #13
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 14
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #14
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 15
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #15
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 16
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #16
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 17
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #17
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 18
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #18
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 19
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #19
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 20
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #20
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 21
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #21
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 22
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #22
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 23
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #23
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 24
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #24
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 25
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #25
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 26
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #26
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 27
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #27
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 28
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #28
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 29
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #29
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 30
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #30
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 31
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #31
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 32
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #32
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 33
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #33
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 34
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #34
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 35
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #35
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 36
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #36
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 37
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #37
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 38
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #38
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 39
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #39
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 40
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #40
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 41
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #41
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 42
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #42
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 43
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #43
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 44
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #44
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 45
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #45
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 46
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #46
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 47
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #47
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== error 48
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== snapshot #48
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Main.mainProcess(Main.java:284)
+	at Main.main(Main.java:333)
+
+
+====================================================== results
+error #1: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #2: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #3: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #4: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #5: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #6: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #7: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #8: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #9: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #10: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #11: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #12: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #13: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #14: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #15: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #16: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #17: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #18: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #19: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #20: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #21: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #22: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #23: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #24: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #25: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #26: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #27: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #28: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #29: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #30: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #31: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #32: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #33: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #34: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #35: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #36: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #37: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #38: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #39: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #40: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #41: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #42: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #43: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #44: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #45: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #46: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #47: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+error #48: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Main.mainProcess(Main..."
+
+====================================================== statistics
+elapsed time:       00:00:07
+states:             new=1599,visited=0,backtracked=1599,end=752
+search:             maxDepth=17,constraints=0
+choice generators:  thread=1 (signal=0,lock=1,sharedRef=0,threadApi=0,reschedule=0), data=799
+heap:               new=1176,released=6818,maxLive=358,gcCycles=753
+instructions:       34474
+max memory:         303MB
+loaded code:        classes=68,methods=1543
+
+====================================================== search finished: 11/7/26 9:24 AM

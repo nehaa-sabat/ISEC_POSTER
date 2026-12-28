@@ -1,0 +1,14 @@
+
+== coverage at equal ==  n per config: {'A': 20, 'C3': 20, 'D': 20, 'E': 20}
+pair       A12   p_perm  p_approx  p_Holm(perm)
+ C3 vs D   0.47   0.762   0.764     0.762
+ C3 vs E   0.38   0.196   0.195     0.588
+  D vs A   0.61   0.220   0.219     0.588
+  E vs A   0.65   0.086   0.088     0.345
+
+== coverage at budget ==  n per config: {'A': 20, 'C3': 20, 'D': 20, 'E': 20}
+pair       A12   p_perm  p_approx  p_Holm(perm)
+ C3 vs D   0.34   0.088   0.089     0.186
+ C3 vs E   0.26   0.007   0.009     0.028
+  D vs A   0.64   0.120   0.119     0.186
+  E vs A   0.67   0.062   0.063     0.186

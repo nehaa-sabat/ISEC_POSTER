@@ -1,0 +1,41 @@
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:17: error: cannot find symbol
+  public static void checkEquality(Outputs outSPF, Outputs outJR) {
+                                   ^
+  symbol:   class Outputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:17: error: cannot find symbol
+  public static void checkEquality(Outputs outSPF, Outputs outJR) {
+                                                   ^
+  symbol:   class Outputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:11: error: cannot find symbol
+    Replace r = new Replace();
+    ^
+  symbol:   class Replace
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:11: error: cannot find symbol
+    Replace r = new Replace();
+                    ^
+  symbol:   class Replace
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:12: error: cannot find symbol
+    Outputs out1 = new Outputs(r.mainProcess(c0, c1, c2, c3, c4));
+    ^
+  symbol:   class Outputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:12: error: cannot find symbol
+    Outputs out1 = new Outputs(r.mainProcess(c0, c1, c2, c3, c4));
+                       ^
+  symbol:   class Outputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:13: error: cannot find symbol
+    Outputs out2 = new Outputs(r.mainProcess(c0, c1, c2, c3, c4));
+    ^
+  symbol:   class Outputs
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/replace5_eqchk/prop2/Main.java:13: error: cannot find symbol
+    Outputs out2 = new Outputs(r.mainProcess(c0, c1, c2, c3, c4));
+                       ^
+  symbol:   class Outputs
+  location: class Main
+8 errors

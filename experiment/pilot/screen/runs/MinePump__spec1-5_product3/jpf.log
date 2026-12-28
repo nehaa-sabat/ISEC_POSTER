@@ -1,0 +1,2199 @@
+symbolic.min_int=-2147483648
+symbolic.min_long=-9223372036854775808
+symbolic.min_short=-32768
+symbolic.min_byte=-128
+symbolic.min_char=0
+symbolic.max_int=2147483647
+symbolic.max_long=9223372036854775807
+symbolic.max_short=32767
+symbolic.max_byte=127
+symbolic.max_char=65535
+symbolic.min_double=4.9E-324
+symbolic.max_double=1.7976931348623157E308
+JavaPathfinder core system v8.0 - (C) 2005-2014 United States Government. All rights reserved.
+
+
+====================================================== system under test
+Main.main()
+
+====================================================== search started: 11/7/26 9:28 AM
+
+====================================================== error 1
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #1
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 2
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #2
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 3
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #3
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 4
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #4
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 5
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #5
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 6
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #6
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 7
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #7
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 8
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #8
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 9
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #9
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 10
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #10
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 11
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #11
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 12
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #12
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 13
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #13
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 14
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #14
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 15
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #15
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 16
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #16
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 17
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #17
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 18
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #18
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 19
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #19
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 20
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #20
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 21
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #21
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 22
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #22
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 23
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #23
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 24
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #24
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 25
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #25
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 26
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #26
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 27
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #27
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 28
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #28
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 29
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #29
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 30
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #30
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 31
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #31
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 32
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #32
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 33
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #33
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 34
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #34
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 35
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #35
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 36
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #36
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 37
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #37
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 38
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #38
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 39
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #39
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 40
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #40
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 41
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #41
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 42
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #42
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 43
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #43
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 44
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #44
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 45
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #45
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 46
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #46
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 47
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #47
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 48
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #48
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 49
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #49
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 50
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #50
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 51
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #51
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 52
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #52
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 53
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #53
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 54
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #54
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 55
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #55
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 56
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #56
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 57
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #57
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 58
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #58
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 59
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #59
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 60
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #60
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 61
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #61
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 62
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #62
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 63
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #63
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 64
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #64
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 65
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #65
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 66
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #66
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 67
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #67
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 68
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #68
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 69
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #69
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 70
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #70
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 71
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #71
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 72
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #72
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 73
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #73
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 74
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #74
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 75
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #75
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 76
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #76
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 77
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #77
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 78
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #78
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 79
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #79
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 80
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #80
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 81
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #81
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 82
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #82
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 83
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #83
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 84
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #84
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 85
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #85
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 86
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #86
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 87
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #87
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 88
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #88
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 89
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #89
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 90
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #90
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 91
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #91
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 92
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #92
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 93
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #93
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 94
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #94
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 95
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #95
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 96
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #96
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 97
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #97
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 98
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #98
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 99
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #99
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 100
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #100
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 101
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #101
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 102
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #102
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 103
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #103
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 104
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #104
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 105
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #105
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 106
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #106
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 107
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #107
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 108
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #108
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 109
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #109
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 110
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #110
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 111
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #111
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 112
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #112
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 113
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #113
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== error 114
+gov.nasa.jpf.vm.NoUncaughtExceptionsProperty
+java.lang.AssertionError
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== snapshot #114
+thread java.lang.Thread:{id:0,name:main,status:RUNNING,priority:5,isDaemon:false,lockCount:0,suspendCount:0}
+  call stack:
+	at Actions.Specification3(Actions.java:104)
+	at Actions.timeShift(Actions.java:50)
+	at Main.randomSequenceOfActions(Main.java:50)
+	at Main.main(Main.java:16)
+
+
+====================================================== results
+error #1: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #2: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #3: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #4: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #5: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #6: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #7: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #8: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #9: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #10: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #11: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #12: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #13: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #14: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #15: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #16: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #17: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #18: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #19: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #20: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #21: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #22: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #23: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #24: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #25: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #26: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #27: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #28: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #29: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #30: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #31: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #32: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #33: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #34: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #35: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #36: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #37: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #38: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #39: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #40: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #41: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #42: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #43: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #44: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #45: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #46: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #47: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #48: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #49: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #50: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #51: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #52: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #53: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #54: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #55: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #56: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #57: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #58: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #59: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #60: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #61: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #62: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #63: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #64: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #65: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #66: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #67: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #68: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #69: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #70: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #71: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #72: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #73: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #74: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #75: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #76: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #77: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #78: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #79: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #80: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #81: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #82: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #83: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #84: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #85: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #86: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #87: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #88: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #89: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #90: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #91: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #92: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #93: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #94: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #95: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #96: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #97: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #98: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #99: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #100: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #101: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #102: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #103: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #104: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #105: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #106: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #107: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #108: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #109: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #110: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #111: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #112: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #113: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+error #114: gov.nasa.jpf.vm.NoUncaughtExceptionsProperty "java.lang.AssertionError  at Actions.Specification..."
+
+====================================================== statistics
+elapsed time:       00:00:07
+states:             new=2531,visited=0,backtracked=2531,end=1152
+search:             maxDepth=13,constraints=0
+choice generators:  thread=1 (signal=0,lock=1,sharedRef=0,threadApi=0,reschedule=0), data=1265
+heap:               new=4482,released=15752,maxLive=390,gcCycles=1842
+instructions:       275858
+max memory:         303MB
+loaded code:        classes=73,methods=1573
+
+====================================================== search finished: 11/7/26 9:28 AM

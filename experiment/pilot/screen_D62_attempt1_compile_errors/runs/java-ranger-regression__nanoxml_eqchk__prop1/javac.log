@@ -1,0 +1,16 @@
+/opt/sv-benchmarks/java/java-ranger-regression/nanoxml_eqchk/prop1/Main.java:15: error: cannot find symbol
+    DumpXML d = new DumpXML();
+    ^
+  symbol:   class DumpXML
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/nanoxml_eqchk/prop1/Main.java:15: error: cannot find symbol
+    DumpXML d = new DumpXML();
+                    ^
+  symbol:   class DumpXML
+  location: class Main
+/opt/sv-benchmarks/java/java-ranger-regression/nanoxml_eqchk/prop1/Main.java:17: error: cannot find symbol
+    DumpXML.numIdentifiers = 0; // commenting this line out causes the equivalence check to fail
+    ^
+  symbol:   variable DumpXML
+  location: class Main
+3 errors

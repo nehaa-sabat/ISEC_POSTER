@@ -1,0 +1,45 @@
+llm placement: size_vram=0
+llm warm
+13:54:43 done C3 seed6: # END,84659344,606500,1314,time_budget
+llm placement: size_vram=0
+llm warm
+14:04:48 done C3 seed7: # END,87194077,603301,1317,time_budget
+llm placement: size_vram=0
+llm warm
+14:14:54 done C3 seed8: # END,86088300,603843,1306,time_budget
+llm placement: size_vram=0
+llm warm
+14:25:05 done C3 seed9: # END,91107662,608027,1317,time_budget
+llm placement: size_vram=0
+llm warm
+14:35:13 done C3 seed10: # END,89180118,605665,1317,time_budget
+llm placement: size_vram=0
+llm warm
+14:45:15 done C3 seed11: # END,89620658,600010,1389,time_budget
+llm placement: size_vram=0
+llm warm
+14:55:18 done C3 seed12: # END,89007037,600000,1317,time_budget
+llm placement: size_vram=0
+llm warm
+15:05:24 done C3 seed13: # END,84570027,604044,1406,time_budget
+llm placement: size_vram=0
+llm warm
+15:15:26 done C3 seed14: # END,89738490,600070,1389,time_budget
+llm placement: size_vram=0
+llm warm
+15:25:32 done C3 seed15: # END,86623051,603131,1317,time_budget
+llm placement: size_vram=0
+llm warm
+15:35:34 done C3 seed16: # END,77922056,600072,1300,time_budget
+llm placement: size_vram=0
+llm warm
+15:45:43 done C3 seed17: # END,88094249,607020,1314,time_budget
+llm placement: size_vram=0
+llm warm
+15:55:49 done C3 seed18: # END,103269016,603686,1317,time_budget
+llm placement: size_vram=0
+llm warm
+16:05:51 done C3 seed19: # END,104582875,600046,1314,time_budget
+llm placement: size_vram=0
+llm warm
+16:15:53 done C3 seed20: # END,101211702,600028,1306,time_budget
