@@ -3,3 +3,11 @@ not_for_repo/
 ~$*
 __pycache__/
 *.pyc
+
+# Folders created by the README's reproduction commands
+paper_5seeds/
+poster_20seeds/
+
+# Other people's files and template copies kept in the top folder
+QOracle_ISEC2027_CameraReady*.pdf
+interim-layout*.docx
